@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="t d" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace">
+<title id="t">Malla</title><desc id="d">Dos clases coinciden el lunes de 11:00 a 13:00. Malla encuentra otra combinación con cinco materias, 22 horas y ningún cruce.</desc>
+<style>text{white-space:pre}@keyframes c0{0%,6%{opacity:0}6.6%,96%{opacity:1}96.6%,100%{opacity:0}}@keyframes c1{0%,24%{opacity:0}24.6%,96%{opacity:1}96.6%,100%{opacity:0}}@keyframes c2{0%,52%{opacity:0}52.6%,96%{opacity:1}96.6%,100%{opacity:0}}@keyframes c3{0%,58%{opacity:0}58.6%,96%{opacity:1}96.6%,100%{opacity:0}}.mv{transform:translate(255px,-92px)}@keyframes mv{0%,24%{transform:translate(0,0)}29%,34%{transform:translate(88px,-21px)}39%,44%{transform:translate(176px,-42px)}50%,97%{transform:translate(255px,-92px)}100%{transform:translate(0,0)}}.mc{fill:#3ddc97}@keyframes mc{0%,5%{fill:#ffd166}7%,45%{fill:#ff7a59}50%,97%{fill:#3ddc97}100%{fill:#ffd166}}@keyframes c4{0%,6%{opacity:0}6.6%,45%{opacity:1}45.6%,100%{opacity:0}}@keyframes c5{0%,51%{opacity:0}51.6%,96%{opacity:1}96.6%,100%{opacity:0}}@keyframes haz{from{transform:translateY(-120px)}to{transform:translateY(490px)}}.haz{opacity:0}@media (prefers-reduced-motion:no-preference){.c0{animation:c0 9s linear infinite}.c1{animation:c1 9s linear infinite}.c2{animation:c2 9s linear infinite}.c3{animation:c3 9s linear infinite}.mv{animation:mv 9s cubic-bezier(.6,0,.2,1) infinite}.mc{animation:mc 9s linear infinite}.c4{animation:c4 9s linear infinite}.c5{animation:c5 9s linear infinite}.haz{opacity:1;animation:haz 8s linear infinite}}</style>
+<defs><clipPath id="v"><rect x="1" y="1" width="1198" height="368" rx="14"/></clipPath>
+<pattern id="l" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".11"/></pattern>
+<linearGradient id="b" x2="0" y2="1"><stop stop-color="#3ddc97" stop-opacity="0"/><stop offset=".5" stop-color="#3ddc97" stop-opacity=".06"/><stop offset="1" stop-color="#3ddc97" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#v)"><rect x="0" y="0" width="1200" height="370" fill="#0b110f" /><text x="40" y="104" font-size="42" fill="#3ddc97" textLength="126" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="700">Malla</text>
+<text x="40" y="142" font-size="20" fill="#7f9a8f" textLength="468" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >Planificador de horarios universitarios</text>
+<text x="40" y="194" font-size="21" fill="#3ddc97" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >$ </text><text x="65.2" y="194" font-size="21" fill="#d5ebe1" textLength="138.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >abrir malla</text>
+<g class="c0 "><text x="40" y="232" font-size="20" fill="#ff7a59" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >cruce   </text><text x="136" y="232" font-size="20" fill="#d5ebe1" textLength="240" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >lunes, 11:00 a 13:00</text></g>
+<g class="c1 "><text x="40" y="266" font-size="20" fill="#ffd166" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >busca   </text><text x="136" y="266" font-size="20" fill="#d5ebe1" textLength="192" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >otra combinación</text></g>
+<g class="c2 "><text x="40" y="300" font-size="20" fill="#3ddc97" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >listo   </text><text x="136" y="300" font-size="20" fill="#d5ebe1" textLength="240" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >5 materias, 22 horas</text></g>
+<g class="c3 "><text x="40" y="334" font-size="20" fill="#d5ebe1" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >        </text><text x="136" y="334" font-size="20" fill="#3ddc97" textLength="96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >0 cruces</text></g>
+<g transform="translate(700 78)">
+<text x="38" y="14" font-size="19" fill="#7f9a8f" textLength="11.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >L</text>
+<text x="126" y="14" font-size="19" fill="#7f9a8f" textLength="11.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >M</text>
+<text x="214" y="14" font-size="19" fill="#7f9a8f" textLength="11.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >X</text>
+<text x="302" y="14" font-size="19" fill="#7f9a8f" textLength="11.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >J</text>
+<text x="390" y="14" font-size="19" fill="#7f9a8f" textLength="11.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >V</text>
+<rect x="0" y="26" width="1" height="210" fill="#2b3b35" />
+<rect x="0" y="26" width="440" height="1" fill="#2b3b35" />
+<rect x="88" y="26" width="1" height="210" fill="#2b3b35" />
+<rect x="0" y="68" width="440" height="1" fill="#2b3b35" />
+<rect x="176" y="26" width="1" height="210" fill="#2b3b35" />
+<rect x="0" y="110" width="440" height="1" fill="#2b3b35" />
+<rect x="264" y="26" width="1" height="210" fill="#2b3b35" />
+<rect x="0" y="152" width="440" height="1" fill="#2b3b35" />
+<rect x="352" y="26" width="1" height="210" fill="#2b3b35" />
+<rect x="0" y="194" width="440" height="1" fill="#2b3b35" />
+<rect x="440" y="26" width="1" height="210" fill="#2b3b35" />
+<rect x="0" y="236" width="440" height="1" fill="#2b3b35" />
+<rect x="5" y="30" width="79" height="35" fill="#6cc7ff" rx="5" opacity=".55"/>
+<rect x="93" y="30" width="79" height="77" fill="#3ddc97" rx="5" opacity=".55"/>
+<rect x="181" y="72" width="79" height="35" fill="#6cc7ff" rx="5" opacity=".55"/>
+<rect x="269" y="156" width="79" height="35" fill="#b69cff" rx="5" opacity=".55"/>
+<rect x="357" y="30" width="79" height="35" fill="#3ddc97" rx="5" opacity=".55"/>
+<rect x="357" y="114" width="79" height="77" fill="#ffd166" rx="5" opacity=".55"/>
+<rect x="93" y="156" width="79" height="35" fill="#ffd166" rx="5" opacity=".55"/>
+<rect x="5" y="114" width="79" height="77" fill="#b69cff" rx="5" opacity=".85"/>
+<g class="mv"><rect class="mc" x="14" y="122" width="79" height="77" rx="5" stroke="#0b110f" stroke-width="3"/>
+<g class="c4 "><text x="46" y="172" font-size="34" fill="#0b110f" textLength="20.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="700">!</text></g>
+</g>
+<g class="c5 "><path d="M294 68l11 12 22-26" stroke="#0b110f" stroke-width="7" fill="none"/></g>
+</g>
+<rect class="haz" width="1200" height="120" fill="url(#b)"/><rect x="0" y="44" width="1200" height="326" fill="url(#l)" />
+<rect x="0" y="0" width="1200" height="44" fill="#15201c" /><circle cx="26" cy="22" r="7" fill="#ff7a59"/><circle cx="50" cy="22" r="7" fill="#ffd166"/><circle cx="74" cy="22" r="7" fill="#3ddc97"/>
+<text x="447" y="28" font-size="17" fill="#7f9a8f" textLength="306" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >alan@github: ~/proyectos/malla</text></g>
+<rect x="1" y="1" width="1198" height="368" rx="14" fill="none" stroke="#2b3b35" stroke-width="2"/></svg>

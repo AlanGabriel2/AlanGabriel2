@@ -1,0 +1,161 @@
+{
+  "TIP01BFT01": [],
+  "TIP01BFT02": [],
+  "TIP01BFT03": [],
+  "TIP01BFT04": [],
+  "TIP01BFT06": [],
+  "TIP01BCL05": [],
+  "TIP02BFT01": [
+    "TIP01BFT03"
+  ],
+  "TIP02BFT02": [
+    "TIP01BFT02"
+  ],
+  "TIP02BFT03": [
+    "TIP01BFT04"
+  ],
+  "TIP02BFT04": [
+    "TIP01BFT01"
+  ],
+  "TIP02BFT05": [
+    "TIP01BFT01"
+  ],
+  "TIP03BFT01": [
+    "TIP02BFT01"
+  ],
+  "TIP03BFT02": [
+    "TIP01BFT06"
+  ],
+  "TIP03BFT03": [
+    "TIP01BCL05"
+  ],
+  "TIP03BFT04": [
+    "TIP02BFT03"
+  ],
+  "TIP03BFT05": [
+    "TIP02BFT04"
+  ],
+  "TIP03BFT06": [
+    "TIP02BFT05",
+    "TIP02BFT02"
+  ],
+  "TIP02BCL06": [
+    "TIP01BCL05"
+  ],
+  "TIP04BFT01": [
+    "TIP03BFT01"
+  ],
+  "TIP04BFT02": [
+    "TIP03BFT02"
+  ],
+  "TIP04BFT03": [
+    "TIP03BFT02"
+  ],
+  "TIP04BFT04": [
+    "TIP03BFT06",
+    "TIP03BFT05"
+  ],
+  "TIP04BFT05": [
+    "TIP03BFT04"
+  ],
+  "TIP05BFT01": [
+    "TIP04BFT01",
+    "TIP04BFT05"
+  ],
+  "TIP05BFT02": [
+    "TIP04BFT02"
+  ],
+  "TIP05BFT03": [
+    "TIP04BFT03"
+  ],
+  "TIP05BFT04": [
+    "TIP04BFT05"
+  ],
+  "TIP05BFT05": [
+    "TIP04BFT05"
+  ],
+  "TIP06BFT01": [
+    "TIP05BFT01"
+  ],
+  "TIP06BFT02": [
+    "TIP05BFT04",
+    "TIP04BFT04"
+  ],
+  "TIP06BFT03": [],
+  "TIP06BFT04": [
+    "TIP05BFT05"
+  ],
+  "TIP06BFT05": [
+    "TIP03BFT05"
+  ],
+  "TIP06PVS1": [],
+  "TIP07BFT01": [
+    "TIP06BFT01"
+  ],
+  "TIP07BFT02": [
+    "TIP06BFT02"
+  ],
+  "TIP07BFT03": [
+    "TIP03BFT03"
+  ],
+  "TIP07BFT04": [
+    "TIP06BFT02",
+    "TIP06BFT03"
+  ],
+  "TIP07BFT05": [
+    "TIP06BFT05"
+  ],
+  "TIP07BFT06": [
+    "TIP03BFT03"
+  ],
+  "TIP07PVS1": [],
+  "TIP08BFT01": [
+    "TIP07BFT01"
+  ],
+  "TIP08BFT02": [
+    "TIP07BFT04",
+    "TIP07BFT01"
+  ],
+  "TIP08BFT03": [
+    "TIP07BFT02"
+  ],
+  "TIP08BFT04": [
+    "TIP07BFT04"
+  ],
+  "TIP08BFT05": [
+    "TIP07BFT02"
+  ],
+  "TIP08PPPP1": [],
+  "TIP08PPPP2": [],
+  "TIP09BFT01": [
+    "TIP08BFT05"
+  ],
+  "TIP09BFT02": [
+    "TIP08BFT02"
+  ],
+  "TIP09BFT03": [
+    "TIP08BFT04",
+    "TIP08BFT03"
+  ],
+  "TIP09BFT04": [
+    "TIP08BFT01"
+  ],
+  "TIP09TEMTT1": [
+    "TIP08PPPP2",
+    "TIP08BFT05"
+  ],
+  "TIP07PPPP3": [],
+  "TIP10BFT01": [
+    "TIP09BFT02"
+  ],
+  "TIP10BFT02": [
+    "TIP09BFT02"
+  ],
+  "TIP10BFT03": [
+    "TIP08BFT01"
+  ],
+  "TIP10BFT04": [
+    "TIP09BFT03"
+  ],
+  "TIP10TEMTT1": []
+}
